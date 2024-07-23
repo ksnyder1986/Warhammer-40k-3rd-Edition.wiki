@@ -1,8 +1,7 @@
-**Adeptus Custodes**
-
+# **Adeptus Custodes**
 **3<sup>rd</sup> Edition Homebrew Codex**
 
-**Lore**
+## **Lore**
 
 The Legio Custodes and the Anathema Psykana are ancient military orders that predate the Great Crusade. They served closely with The Emperor of Mankind during the Great Crusade and the Horus Heresy, but after the Emperor was confined to the Golden Throne the two orders faded from public view. They both hold the distinction of being the only humans permitted to walk the inner sanctum of the Imperial Palace.
 
@@ -12,15 +11,15 @@ The Anathema Psykana, also known as the Sisters of Silence, are an all-female mi
 
 _Author Notes: The goal of writing this codex is to provide a realistic army list that fits into the 3<sup>rd</sup> Edition point schemes. This is performed by using comparable units from other codices. For this list, the obvious other codices to utilize are the Daemon Hunters, Witch Hunters, and Space Marines. Notes will be included within each entry to explain where the unit is derived._
 
-**Army Special Rules**
+## **Army Special Rules**
 
 **Allarus Terminator Armour:** The Allarus Terminator Armour is an expertly crafted version of Tactical Dreadnought Armour worn exclusively by the Allarus Custodians. The armour provides a 2+ armour save and a 5+ invulnerable save. In addition, the armour is always equipped with a wrist mounted grenade launcher. This grenade launcher does not prevent the model with the armour from being equipped with a two-handed weapon.
 
 **Null Maidens:** Sisters of Silence are psychic nulls and their presence dampens any psychic powers occurring near them. Enemy psykers within 24” who attempt to use any psychic powers that would affect the Sister of Silence or any unit they have joined take their Psychic test at -1 to their Leadership. The effects are not cumulative.
 
-**HQ**
+## **HQ**
 
-**0 - 1 Captain General**
+### **0 - 1 Captain General**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,7 +37,7 @@ _Author Notes: The goal of writing this codex is to provide a realistic army lis
 
 _Notes: This unit is based on the 9<sup>th</sup> Edition unit of the same name. This is the strongest HQ choice in the army and therefore the stat-line of the Grand Master from the Grey Knights was a perfect fit. The Castellan Axe is given the same stats as a power fist which is equivalent to a nemesis force weapon, but 5 points is removed because the storm bolter is not on the Captain General._
 
-**0 - 1 Blade Champion**
+### **0 - 1 Blade Champion**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,7 +57,7 @@ _Notes: This unit is based on the 9<sup>th</sup> Edition unit of the same name. 
 
 _Notes: This unit is based on the 9<sup>th</sup> Edition unit of the same name. For a stat-line The Emperor’s Champion was used at the starting point, normally a 105 point model. If you remove the purity seals (5), iron halo (25) and master-crafted bolt pistol (16) you are left with 59 points._
 
-**Shield-Captain**
+### **Shield-Captain**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -76,7 +75,7 @@ _Notes: This unit is based on the 9<sup>th</sup> Edition unit of the same name. 
 
 _Notes: This unit is a Grey Knight Justiciar that has no weapons. Reducing the points from 50 to 35 seems fair for a model that needs to buy its own weapons._
 
-**Knight-Centura**
+### **Knight-Centura**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -96,9 +95,9 @@ _Notes: This unit is a Grey Knight Justiciar that has no weapons. Reducing the p
 
 _Notes: The Knight-Centura uses the Canoness stat-line from the Witch Hunters codex. The Null Maidens rule is the same as the 5 point item Hexagrammic Wards. The Soulless rule is the same as a 20 point Psychic Hood._
 
-**TROOPS**
+## **TROOPS**
 
-**Custodian Guard Squad**
+### **Custodian Guard Squad**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,7 +121,7 @@ The Vexilus Praetor may purchase weapons from the Adeptus Custodes armoury and u
 
 _Notes: This unit is based on the 7<sup>th</sup> Edition unit of the same name but toned down a little so that Grey Knight stat-line could be utilized. Normally Grey Knights are 25 points, but the Guardian Spear is considered a power weapon for the Guardians, which is not true for the Grey Knight’s Nemesis Force Weapon. An additional 10 points seems fair when considering the ability to swap out for a power weapon and storm shield._
 
-**Prosecutor Squad**
+### **Prosecutor Squad**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,9 +140,9 @@ _Notes: This unit is based on the 7<sup>th</sup> Edition unit of the same name b
 
 _Notes: The Prosecutors use the Battle Sisters Squad’s stat-line from the Witch Hunters codex. The Null Maidens rule is the same as the 5 point item Hexagrammic Wards added to each model._
 
-**ELITES**
+## **ELITES**
 
-**Allarus Custodians**
+### **Allarus Custodians**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -167,7 +166,7 @@ The Vexilus Praetor may purchase weapons from the Adeptus Custodes armoury and u
 
 _Notes: This unit is based on the 8<sup>th</sup> Edition unit of the same name. For a stat-line a Grey Knight Terminator is a good start as one of the most elite units in the game. To give the unit the same type of grenade launcher in place of the storm bolter the normal difference in price for a BS 4 models is 10 points. The Guardian Spear can be given the same stats of a Nemesis Force Weapon to keep the points stead on that option. Given that for a Grey Knight a Power Weapon is 15 points, and the Nemesis Force Weapon is a +2 S Power Weapon, making the Castellan Axe a 25 point Power Fist seemed fair to keep the weapon costs the same. Finally, the Praetor is +20 points due to auto addition of a Sacred Standard._
 
-**Custodian Wardens**
+### **Custodian Wardens**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,7 +192,7 @@ The Vexilus Praetor may purchase weapons from the Adeptus Custodes armoury and u
 
 _Notes: This unit is based on the 8<sup>th</sup> Edition unit of the same name but toned down a little so that Grey Knight stat-line could be utilized. Normally Grey Knights are 25 points, but the Guardian Spear is considered a power weapon for the Guardians, which is not true for the Grey Knight’s Nemesis Force Weapon. An additional 10 points seems fair when considering the ability to swap out for a power fist. The Feel No Pain rule adds 5 additional points._
 
-**Vigilator Squad**
+### **Vigilator Squad**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,9 +211,9 @@ _Notes: This unit is based on the 8<sup>th</sup> Edition unit of the same name b
 
 _Notes: The Prosecutors use the Battle Sisters Squad’s stat-line from the Witch Hunters codex. The Null Maidens rule is the same as the 5 point item Hexagrammic Wards added to each model. A power weapon in that codex is 10 points._
 
-**FAST ATTACK**
+## **FAST ATTACK**
 
-**Vertus Preators**
+### **Vertus Preators**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -239,7 +238,7 @@ _Notes: The Prosecutors use the Battle Sisters Squad’s stat-line from the Witc
 
 _Notes: There is no equivalent unit for jet bike equipped space marines in 3<sup>rd</sup> Edition. A Space Marine bike is a 20-point upgrade, so adding 25 points for the extra abilities of the jet bike feels fair if added to a Custodian’s normal cost._
 
-**Witchseeker Squad**
+### **Witchseeker Squad**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,9 +259,9 @@ _Notes: There is no equivalent unit for jet bike equipped space marines in 3<sup
 
 _Notes: The Prosecutors use the Battle Sisters Squad’s stat-line from the Witch Hunters codex. The Null Maidens rule is the same as the 5 point item Hexagrammic Wards added to each model. A flamer for that squad is normally 6 points._
 
-**Dedicated Transport**
+## **Dedicated Transport**
 
-**Rhino**
+### **Rhino**
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
@@ -280,9 +279,9 @@ _Notes: The Prosecutors use the Battle Sisters Squad’s stat-line from the Witc
 
 **Reliable Engines:** If a Rhino is immobilized and spends a turn without firing any weapons its drive may be able to effect a temporary repair that turn. On a D6 roll of 6 the vehicle will be free to move in its next Movement phase.
 
-**HEAVY SUPPORT**
+## **HEAVY SUPPORT**
 
-**Contemptor Dreadnought**
+### **Contemptor Dreadnought**
 
 | **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -302,7 +301,7 @@ _Notes: The Prosecutors use the Battle Sisters Squad’s stat-line from the Witc
 
 _Notes: The vehicle design rules were utilized to point this vehicle. The base cost for a normal speed walker with the 14-12-10 armour stats is 70 points. A dreadnought close combat weapon for a WS 5 vehicle with 4 attacks is 100 points and a combi-bolter is 6. The Imperial Shield, which is normally only fitted on warmachines, is 35 points._
 
-**Land Raider**
+### **Land Raider**
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
@@ -322,7 +321,7 @@ _Notes: The vehicle design rules were utilized to point this vehicle. The base c
 
 **Fire Control:** The Land Raider may always fire one additional weapon system to those it would normally be able to fire. This shot may be against a different target to that engaged by the crew. Automatic targeting is less accurate and therefore conducted with BS2. If the crew are stunned or shaken, the Machine Spirit may still fire a weapon using this rule.
 
-**Land Raider Prometheus**
+### **Land Raider Prometheus**
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
@@ -344,7 +343,7 @@ _Notes: The vehicle design rules were utilized to point this vehicle. The base c
 
 **Improved Comms:** The Adeptus Custodes player may re-roll one Reserve roll per turn.
 
-**Adeptus Custodes Armoury**
+## **Adeptus Custodes Armoury**
 
 | **Wargear** | **Pts** |
 | --- | --- |
@@ -387,15 +386,15 @@ _Notes: The vehicle design rules were utilized to point this vehicle. The base c
 | Pair of Lightning Claws<sup>A</sup> | 30  |
 | Storm Bolter<sup>S</sup> | 10  |
 
-1 Independent Characters Only
+<sup>1 Independent Characters Only</sup>
 
-2 Models in Allarus Armour may not purchase
+<sup>2 Models in Allarus Armour may not purchase</sup>
 
-3 Only Models on Jetbikes may purchase
+<sup>3 Only Models on Jetbikes may purchase</sup>
 
-A Only Custodians may purchase
+<sup>A Only Custodians may purchase</sup>
 
-S Only Sisters of Silence may purchase
+<sup>S Only Sisters of Silence may purchase</sup>
 
 **Allarus Armour:** A model wearing Allarus Terminator Armour has a 2+ armour save and a 5+ invulnerable save. Also, any model wearing Terminator Armour can be teleported onto the battlefield, and set up using the Deep Strike rules, but only if the mission allows for Deep Strike to be used. If the mission does not allow troops to use the Deep Strike rules then the model must be set up normally with the rest of the army.
 
