@@ -1,8 +1,7 @@
-**Adeptus Mechanicus**
-
+# **Adeptus Mechanicus**
 **3<sup>rd</sup> Edition Homebrew Codex**
 
-**Lore**
+## **Lore**
 
 The Mechanicum are an ancient organization founded on Mars that rose to domination during the Age of Strife. This organization is rooted in the theology that a divine being named the Omnissiah was present in all advanced technology and machinery. During the civil wars the faction transformed Mars into a forge world dedicated to the construction of machinery and researching new technologies. They branched out throughout the galaxy to found additional forge worlds through gaps in the warp storms surrounding the Sol system.
 
@@ -12,9 +11,9 @@ At the turn of the 41<sup>st</sup> millennium that Adeptus Mechanicus remains a 
 
 _Author Notes: The goal of writing this codex is to provide a realistic army list that fits into the 3<sup>rd</sup> Edition point schemes. The Mechanicus in later editions are given unique weaponry and vehicles that ensure it is nearly impossible to do a conversion from those editions to 3<sup>rd</sup>. To simplify the conversion this homebrew follows the maxim of “keep it simple stupid” by using the 2003 Imperial Guard codex as a foundation. By utilizing the regimental doctrines of Cyber-Enhancement, Carapace Armour, Sharpshooters and Chem-Inhalers you have what is closest to cybernetic warriors for your ordinary troops. Then if you utilize the Vehicle Design Rules and take units from other codexes you can make a strong codex that covers the units from the 7<sup>th</sup> Edition codex._
 
-**HQ**
+## **HQ**
 
-**Tech-Priest Dominus**
+### **Tech-Priest Dominus**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +31,7 @@ _Author Notes: The goal of writing this codex is to provide a realistic army lis
 
 _Notes: This unit is based on the same entry that is in the Imperial Guard codex. A 15 point increased based on 1 W and 1A matches what is observed in the Command Squad entry in the Imperial Guard codex._
 
-**Tech-Priest Enginseer**
+### **Tech-Priest Enginseer**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -50,7 +49,7 @@ _Notes: This unit is based on the same entry that is in the Imperial Guard codex
 
 _Notes: This unit is based on the same entry that is in the Imperial Guard codex._
 
-**Servitor Retinue**
+### **Servitor Retinue**
 
 The Servitors may only be taken as part of a Tech-Priest’s retinue.
 
@@ -78,9 +77,9 @@ The Servitors may only be taken as part of a Tech-Priest’s retinue.
 
 **Wargear:** None
 
-**ELITES**
+## **ELITES**
 
-**Electro-Priests**
+### **Electro-Priests**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -104,7 +103,7 @@ The Servitors may only be taken as part of a Tech-Priest’s retinue.
 
 _Notes: The Electro-Priests are based on the Ogryn unit with the Cyber-Enhanced, Chem-Inhalers and Carapace Armour rules. Typically Ogryn cannot have the Cyber-Enhanced or Carapace Armour rules, but allowing them to be equipped with it keeps the unit inline with other units in this army._
 
-**Kastelan Maniple**
+### **Kastelan Maniple**
 
 | **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -118,7 +117,7 @@ For arm weapons each Kastelan Robot must be equipped with either two Power Fist 
 
 _Notes: The Kastelan Robot is built using the Vehicle Design Rules._
 
-**Pteraxii**
+### **Pteraxii**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -145,9 +144,9 @@ For +4 per model the unit can be equipped with Meltabombs.
 
 _Notes: The Pteraxii unit is based on a stormtrooper squad from the 3.5 Imperial Guard codex with the doctrines of Chem-Inhaler and Cyber-Enhancement added. Based on that unit the base cost for a Pteraxii is 14 points. All other costs are based on the normal costs from the stormtrooper squad._
 
-**TROOPS**
+## **TROOPS**
 
-**Skitarii**
+### **Skitarii**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -174,27 +173,7 @@ The entire squad may replace their Lasguns with Shotguns at no cost. For +1 per 
 
 _Notes: The Skitarii unit is based on a guardsman squad from the 3.5 Imperial Guard codex with the doctrines of Carapace Armour, Chem-Inhaler, Cyber-Enhancement and Sharpshooters added. Based on that unit the base cost for a Skitarii is 12 points. All other costs are based on the normal costs from the guardsman squad._
 
-**Dedicated Transport**
-
-**Skorpius Dunerider**
-
-| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
-| --- | --- | --- | --- | --- | --- |
-| Skorpius Dunerider | 3   | 12  | 10  | 10  | 105 |
-
-**Unit Size:** 1 Skorpius Dunerider
-
-**Wargear:** The Skorpius Dunerider has one hull-mounted heavy stubbers on each side of the vehicle and 2 pintle mounted heavy stubbers.
-
-**Transport:** The Skorpius Dunerider can carry up to 12 models.
-
-**Special Rules**
-
-**Open-Topped:**
-
-_Notes: The Skorpius Dunerider is built using the Vehicle Design Rules._
-
-**Sicarian**
+### **Sicarian**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -221,9 +200,29 @@ For +1 per model the unit can be equipped with Frag Grenades. For +2 per model t
 
 _Notes: The Sicarian unit is based on a hardened veteran squad from the 3.5 Imperial Guard codex with the doctrines of Carapace Armour, Chem-Inhaler, Cyber-Enhancement, Chameleon and Hardened Fighters added. Based on that unit the base cost for a Sicarian is 16 points. All other costs are based on the normal costs from the veteran squad._
 
-**FAST ATTACK**
+## **Dedicated Transport**
 
-**Ironstrider Squadron**
+### **Skorpius Dunerider**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Skorpius Dunerider | 3   | 12  | 10  | 10  | 105 |
+
+**Unit Size:** 1 Skorpius Dunerider
+
+**Wargear:** The Skorpius Dunerider has one hull-mounted heavy stubbers on each side of the vehicle and 2 pintle mounted heavy stubbers.
+
+**Transport:** The Skorpius Dunerider can carry up to 12 models.
+
+**Special Rules**
+
+**Open-Topped:**
+
+_Notes: The Skorpius Dunerider is built using the Vehicle Design Rules._
+
+## **FAST ATTACK**
+
+### **Ironstrider Squadron**
 
 | **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -243,7 +242,7 @@ _Notes: The Sicarian unit is based on a hardened veteran squad from the 3.5 Impe
 
 _Notes: The Ironstrider is built using the Vehicle Design Rules._
 
-**Serbery Squadron**
+### **Serbery Squadron**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,9 +273,9 @@ For +2 per model the unit can be equipped with Krak Grenades. For +4 per model t
 
 _Notes: The Serbery unit is based on a rough rider squad from the 3.5 Imperial Guard codex with the doctrines of Carapace Armour, Chem-Inhaler, Cyber-Enhancement, and Sharpshooters added. Based on that unit the base cost for a Serbery is 13 points. All other costs are based on the normal costs from the rough rider squad._
 
-**Heavy Support**
+## **Heavy Support**
 
-**Archaeopter**
+### **Archaeopter**
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
@@ -314,7 +313,7 @@ The landed flyer may take off again on a later friendly movement phase engaging 
 
 _Notes: The Archaeopter is built using the Vehicle Design Rules._
 
-**Kataphron Platoon**
+### **Kataphron Platoon**
 
 A Karaphron Platoon consists of 1 to 3 Kataphron Squads that counts as single Heavy Support choice on the Force Organization chart when deploying and is rolled for collectively when rolling for reserves. Otherwise theu function as independent units.
 
@@ -344,7 +343,7 @@ A Karaphron Platoon consists of 1 to 3 Kataphron Squads that counts as single He
 
 _Notes: Kataphrons utilize the Heavy Weapon platoon from the Imperial Guard Codex where instead of two models the Kataphron is represented by a single model with 2 wounds. The immune to instant death rule ensures that the Kataphron must die to two attacks, just like a two man heavy weapon team would. The doctrine improvements continue to apply to the Kataphron and unlike the Imperial Guard unit the Kataphrons have the option to use a Plasma Cannon._
 
-**Onager Dunecrawler**
+### **Onager Dunecrawler**
 
 | **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -354,7 +353,7 @@ _Notes: Kataphrons utilize the Heavy Weapon platoon from the Imperial Guard Code
 
 **Weapon Options:** The Onager Dunecrawler must be equipped with one main weapon from the following list at the indicated cost: Battle Cannon at 50 points; Daedalus Missile Launcher (Earthshaker) at +60 points; Neutron Laster (Demolisher Cannon) and Heavy Stubber at +62 points; Missile Launcher and Twin-Linked Autocannon at +75 points; or Twin-Linked Phosphor Blaster (Inferno Cannon) at +45 points.
 
-**Skorpius Disintegrator**
+### **Skorpius Disintegrator**
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
@@ -366,7 +365,7 @@ _Notes: Kataphrons utilize the Heavy Weapon platoon from the Imperial Guard Code
 
 **Weapon Options:** The Skorprius Disintegrator must be equipped with one main weapon from the following list at the indicated cost: Ferrumite Cannon (Battle Cannon) at +50 points; or Energy Cannon (Griffon Mortar) at +40 points.
 
-**Adeptus Mechanicus Armoury**
+## **Adeptus Mechanicus Armoury**
 
 | **Wargear** | **Points** |
 | --- | --- |
