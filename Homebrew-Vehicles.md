@@ -255,6 +255,7 @@ The Lord of Skull must also choose a Belly Gun. It can choose from a Daemongore 
 
 _Notes: The Lord of Skulls is built using the Vehicle Design Rules._
 
+### **Maulerfiend**
 
 | **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
