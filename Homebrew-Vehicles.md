@@ -3,7 +3,7 @@
 
 | **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contemptor Dreadnought | 5   | 5   | 710)   | 13 | 12 | 10  | 4   | 4   | 221 |
+| Contemptor Dreadnought | 5   | 5   | 7(10)   | 13 | 12 | 10  | 4   | 4   | 221 |
 
 **Unit Size:** 1 Contemptor Dreadnought
 
@@ -176,6 +176,105 @@ _Notes: The Stormraven Gunship is built using the Vehicle Design Rules._
 _Notes: The Stormraven Gunship is built using the Vehicle Design Rules._
 
 # Chaos Space Marines
+### **Forgefiend**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Forgefiend | 3   | 3   | 6   | 12 | 12 | 10  | 3   | 2   | 106 |
+
+**Unit Size:** 1 Forgefiend
+
+**Force Org Slot:** Heavy Support
+
+**Weapons:** A Forgefiend must be equipped with a pair of arm weapons. They must choose either 2 Hades Autocannons at +100pts or 2 Plasma Cannons at +60pts.
+
+The Forgefiend can add a Plasma Cannon to its mouth for +30pts.
+
+**Options:** A Forgefiend can purchase vehicle upgrades from the Choas Space Marine Armoury, but cannot be equipped with a Dozer Blade or Pintle Combi-bolter. The Forgefiend already has Daemonic Possession as a special rule and purchasing it a second time has no effect.
+
+**Special Rules**
+
+**Daemonic Possession:** A Daemon controls the vehicle and may ignore 'shaken' and 'stunned' results.
+
+**Walker:** See Vehicle chapter in the Main Rule Book for details.
+
+_Notes: The Forgefiend  is built using the Vehicle Design Rules._
+
+
+### **Helldrake**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Helldrake | 3   | 12 | 11 | 11 | 120 |
+
+**Unit Size:** 1 Helldrake
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Helldrake must be equipped with a single mouth weapon; either a Hades Autocannon for +50pts or an Inferno Cannon for +30pts.
+
+* _Hades Autocannon: Range 48", Strength 7, AP 4, Heavy 4._
+
+**Special Rules**
+
+**Daemonic Possession:** A Daemon controls the vehicle and may ignore 'shaken' and 'stunned' results.
+**Flyer:** See VDR or Imperial Armour rules.
+
+_Notes: The Helldrake is built using the Vehicle Design Rules._
+
+### **Khorne Lord of Skulls**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Structure Points** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Lord of Skulls | 4   | 3   | 10   | 13 | 13 | 11 | 3   | 4   | 3 | 325 |
+
+**Unit Size:** 1 Lord of Skulls
+
+**Force Org Slot:** Super Heavy
+
+**Weapons:** The Lord of Skulls is equipped with a War Machine Close Combat Weapon on its Right Arm. It must choose either a Gatling Cannon at +120pts or a Skull Launcher at +90 points for its Left Arm.
+
+The Lord of Skull must also choose a Belly Gun. It can choose from a Daemongore Cannon at +50pts, a Gorestorm Cannon at +50pts or a Ichor Cannon at +30pts.
+
+* _Daemongore Cannon: Range 72", Strength 8, Armour Piercing 3, Ordinance 1/Blast_
+* _Gorestorm Cannon: Range 24", Strength 10, Armour Piercing 2, Ordinance 1/Blast_
+* _Ichor Cannon: Range 24", Strength 6, Armour Piercing 4, Heavy 1 Template_
+* _Gatling Cannon (Frag): Range 48", Strength 4, Armour Piercing 6, Heavy 3/Blast_
+* _Gatling Cannon (Krak): Range 48", Strength 8, Armour Piercing 3, Heavy 3_
+* _Skull Launcher: Range 54", Strength 7, Armour Piercing 2, Heavy 3/Blast, Titan Killer_
+
+**Special Rules**
+
+**Daemonic Possession:** A Daemon controls the vehicle and may ignore 'shaken' and 'stunned' results.
+
+**Destroyer:** A tank with Destroyer upgrade causes enemy units forced to move due to a tank shock on a 4+ with normal saves allowed. A Dreadnought with Destroyer upgrade my re-roll one close combat miss in each round of close combat, and when rolling for Fire Frenzy will trigger Blood Rage on a 1 or 2.
+
+**Slow and Purposeful:** Always count as stationary when firing, even if they moved in the same turn. But move as if in difficult terrain at all times, and never receive +1 Attack for charging. Also strike at I1 in close combat and never perform a Sweeping Advance.
+
+**Super Heavy Tank:** See vehicle design rules for details.
+
+_Notes: The Lord of Skulls is built using the Vehicle Design Rules._
+
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Maulerfiend | 3   | 3   | 6(10)   | 12 | 12 | 10  | 3   | 4   | 160 |
+
+**Unit Size:** 1 Maulerfiend 
+
+**Force Org Slot:** Heavy Support
+
+**Weapons:** A Maulerfiend must be equipped with a pair of Dreadnought Close Combat Weapons.
+
+**Options:** A Maulerfiend can purchase vehicle upgrades from the Choas Space Marine Armoury, but cannot be equipped with a Dozer Blade or Pintle Combi-bolter. The Maulerfiend already has Daemonic Possession as a special rule and purchasing it a second time has no effect.
+
+**Special Rules**
+
+**Daemonic Possession:** A Daemon controls the vehicle and may ignore 'shaken' and 'stunned' results.
+
+**Walker:** See Vehicle chapter in the Main Rule Book for details.
+
+_Notes: The Maulerfiend is built using the Vehicle Design Rules._
 
 # Imperial Guard
 
