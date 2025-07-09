@@ -376,7 +376,205 @@ _Notes: The Wyvern is built using the Vehicle Design Rules._
 
 # Tau
 
+### **Piranha**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Piranha | 3   | 11 | 10 | 10  | 94 |
+
+**Unit Size:** 1 Piranha
+
+**Force Org Slot:** Fast Attack
+
+**Wargear:** The Piranha must be equipped with a nose-mounted Burst Cannon at +5pts or a Fusion Blaster at +10pts. It may also add up to two Seeker Missile for +10pts each.
+
+The Piranha additionally has the Gun Drones vehicle upgrade.
+
+**Options:** A Piranha can purchase vehicle upgrades from the Tau Armoury with the exception of the Gun Drone upgrade (because it already is equipped with it). 
+
+**Special Rules**
+
+**Fast:** See Main Rule Book.
+
+**Open-Topped:** See Main Rule Book.
+
+**Skimmer:** See Main Rule Book.
+
+_Notes: The Piranha is built using the Vehicle Design Rules._
+
+### **Razorshark Strike Fighter**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Razorshark Strike Fighter | 3 | 11 | 10 | 10  | 94 |
+
+**Unit Size:** 1 Razorshark Strike Fighter
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Razorshark Strike Fighter is equipped with a Quad Ion Cannon Turret (counts as an Ion Cannon but with a limited range of 30") and two Seeker Missiles. Additionally, it must be equipped with a Nose Weapon, either a Burst Cannon at +5pts or a Missile Pod at +30pts.
+
+**Options:** A Razorshark Strike Fighter can purchase from the vehicle upgrades from the Tau Armoury only the options of Blacksun Filter, Decoy Launchers, Disruption Pods and Target Lock. It also has available the Escape Pods upgrade from Imperial Armour book.
+
+**Special Rules**
+
+**Flyer:** See Imperial Armour book or Vehicle Design Rules.
+
+_Notes: The Razorshark Strike Fighter is built using the Vehicle Design Rules._
+
+### **Sun Shark Bomber**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Sun Shark Bomber | 3 | 11 | 10 | 10  | 94 |
+
+**Unit Size:** 1 Sun Shark Bomber
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Sun Shark Bomber is equipped with an two Twin-Linked Ion Rifles, two Seeker Missiles and two Pulse Bombs. Additionally, it must be equipped with dorsal mounted weapon, either a Missile Pod at +30 points or a Twin-Linked Missile Pod at +45 points.
+
+_Ion Rifle: Range 30", Strength 7, AP 3, Rapid Fire_
+
+**Options:** A Sun Shark Bomber can purchase from the vehicle upgrades from the Tau Armoury only the options of Blacksun Filter, Decoy Launchers, Disruption Pods and Target Lock. It also has available the Escape Pods upgrade from Imperial Armour book.
+
+**Special Rules**
+
+**Flyer:** See Imperial Armour book or Vehicle Design Rules.
+
+_Notes: The Sun Shark Bomber is built using the Vehicle Design Rules._
+
 # Necron
+
+### **Annihilation Barge**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Annihilation Barge | 4 | 11 | 11 | 11 | 205 |
+
+**Unit Size:** 1 Annihilation Barge
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** An Annihilation Barge is equipped with a Twin-Linked Tesla Destructor and it must purchase a single under carriage weapon from either a Gauss Cannon at +40pts or a Tesla Cannon at +40pts.
+
+_Tesla Cannon: Range 24", Strength 6, AP -, Heavy 2/Tesla_
+
+_Tesla Destructor : Range 24", Strength 7, AP -, Heavy 3/Tesla_
+
+**Special Rules**
+
+**Living Metal:** Attacks which count the target's Armor Value as being less than it really is do not do so against the Annihilation Barge. Similarly, weapons that get additional Armor Penetration dice do not get the extra dice against the Annihilation Barge. Ordnance weapons still roll 2D6 and select the highest.
+
+**Open-Topped:** See Main Rule Book.
+
+**Skimmer:** See Main Rule Book. 
+
+**Tesla Weapons:** A Tesla weapon that rolls a to hit of a 6 causes 2 hits on a target instead of only 1.
+
+_Notes: The Annihilation Barge is built using the Vehicle Design Rules. Tesla weapons did not exist at the time, so pricing them was a guess._
+
+### **Catacomb Command Barge**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Catacomb Command Barge | 4 | 11 | 11 | 11 | 141 |
+
+**Unit Size:** 1 Catacomb Command Barge
+
+**Force Org Slot:** Dedicated Transport. May be purchased at a personal transport for a Necron Lord.
+
+**Wargear:** None.
+
+**Special Rules**
+
+**Chariot:** If the Catacomb Command Barge is assaulted the Necron Lord embarked on it may make melee attacks on the models assaulting it. Resolve the attacks in Initiative order as normal. If the Catacomb Command Barge is destroyed before the Necron Lord can attack then he may not make these attacks.
+
+**Fast:** See Main Rule Book.
+
+**Living Metal:** Attacks which count the target's Armor Value as being less than it really is do not do so against the Catacomb Command Barge. Similarly, weapons that get additional Armor Penetration dice do not get the extra dice against the Catacomb Command Barge. Ordnance weapons still roll 2D6 and select the highest.
+
+**Open-Topped:** See Main Rule Book.
+
+**Skimmer:** See Main Rule Book. 
+
+**Tesla Weapons:** A Tesla weapon that rolls a to hit of a 6 causes 2 hits on a target instead of only 1.
+
+_Notes: The Catacomb Command Barge is built using the Vehicle Design Rules. The concept of a Chariot did not exist at the time, so pricing it was a guess._
+
+### **Ghost Arc**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Ghost Arc | 4 | 11 | 11 | 11 | 165 |
+
+**Unit Size:** 1 Ghost Arc
+
+**Force Org Slot:** Dedicated Transport. May be purchased for a unit of Necron Warriors of 10 models or less.
+
+**Wargear:** The Ghost Arc is equipped with 5 Gauss Flayers.
+
+**Special Rules**
+
+**Living Metal:** Attacks which count the target's Armor Value as being less than it really is do not do so against the Ghost Arc. Similarly, weapons that get additional Armor Penetration dice do not get the extra dice against the Ghost Arc. Ordnance weapons still roll 2D6 and select the highest.
+
+**Open-Topped:** See Main Rule Book.
+
+**Skimmer:** See Main Rule Book. 
+
+**Transport:** A Ghost Arc can transport up to 10 models.
+
+_Notes: The Ghost Arc is built using the Vehicle Design Rules._
+
+### **Night Scythe**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Night Scythe | 3 | 11 | 11 | 11 | 15 |
+
+**Unit Size:** 1 Night Scythe
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Night Scythe is equipped with a Twin-Linked Tesla Destructor.
+
+_Tesla Destructor : Range 24", Strength 7, AP -, Heavy 3/Tesla_
+
+**Special Rules**
+
+**Living Metal:** Attacks which count the target's Armor Value as being less than it really is do not do so against the Night Scythe. Similarly, weapons that get additional Armor Penetration dice do not get the extra dice against the Night Scythe. Ordnance weapons still roll 2D6 and select the highest.
+
+**Flyer:** See Imperial Armour book or Vehicle Design Rules.
+
+**Tesla Weapons:** A Tesla weapon that rolls a to hit of a 6 causes 2 hits on a target instead of only 1.
+
+_Notes: The Night Scythe is built using the Vehicle Design Rules._
+
+### **Triach Stalkers**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Triach Stalker | 4   | 4   | 7  | 11 | 11 | 11 | 2   | 3   | 117  |
+
+**Unit Size:** 1-3 Triach Stalkers
+
+**Force Org Slot:** Elite
+
+**Weapons:** A Triach Stalker must be equipped with one weapon, either a Heat Ray at +55pts, a Particle Projector at +20pts or a Twin-linked Heavy Gauss Cannon at +60pts.
+
+* _Heat Ray (Flamer): Range Template, Strength 5, AP 4, Assault 1/Choose to fire with this profile or Melta profile each turn._
+* _Heat Ray (Melta): Range 24", Strength 8, AP 1, Heavy 1/Choose to fire with this profile or Flamer profile each turn._
+* _Particle Projector: Range 12", Strength 5, AP 2, Assault 3/During Melee counts as a Power Weapon._
+
+**Special Rules**
+
+**Living Metal:** Attacks which count the target's Armor Value as being less than it really is do not do so against the Triach Stalker. Similarly, weapons that get additional Armor Penetration dice do not get the extra dice against the Triach Stalker. Ordnance weapons still roll 2D6 and select the highest.
+
+**Open-Topped:** See Vehicle chapter in the Main Rule Book for details.
+
+**Walker:** See Vehicle chapter in the Main Rule Book for details.
+
+_Notes: The Triach Stalker is built using the Vehicle Design Rules. The Heat Ray is a weapon that choose to fire either as a Heavy Flamer or a Melta Cannon each turn, and the Particle Projector is a Staff of Light._
 
 # Eldar
 
