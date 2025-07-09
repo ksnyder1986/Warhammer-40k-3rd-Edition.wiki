@@ -279,6 +279,99 @@ _Notes: The Maulerfiend is built using the Vehicle Design Rules._
 
 # Imperial Guard
 
+### **Deathstrike Launcher**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Hunter | 3   | 12 | 10 | 10  | 135 |
+
+**Unit Size:** 1 Deathstrike Launcher
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Deathstrike Launcher is equipped with a hull mounted Heavy Bolter and a C.
+
+* _Deathstrike Launcher: Range G24"-960", Strength 10, Armour Piercing 1, Heavy 1/Ordnance. One Shot Only._
+
+**Options:** A Deathstrike Launcher can purchase vehicle upgrades from the Imperial Guard Armoury. 
+
+**Special Rules**
+
+**Assured Destruction:** The Deathstrike Missile cannot be destroyed by a weapon destroyed result, only delayed. A crew shaken or stunned result does not prevent the missile from being fired.
+
+**Deathstrike Missile:** Once the final position of the missile has been determined, mark the impact location with a counter. Roll D3+3" to determine the blast radius. All models fully or partially in range of the blast are hit. Note that its full strength 10 is used for armour penetration regardless of the vehicle's position.
+
+**Five minutes to launch...:** A deathstrike missile may not be fired on the first turn of the game or if the vehicle has moved that turn. When firing, roll a dice and apply the following modifiers:
+* +1 for each full turn
+* -1 for each weapon destroyed
+* -1 if crew shaken/stunned
+
+On a roll of 6 or more, the Deathstrike Missile can be fired. A natural roll of 6 will always result in the missile being launched, regardless of negative modifiers.
+
+**Ignore Cover:** Cover saves may not be taken against hits caused by a Deathstrike missile.
+
+_Notes: The Hunter is built using the Vehicle Design Rules. Pricing the cost of the missile is a fools errand, so making it 35pts more expensive than a Basilisk with the knowledge it can only fire once and possibly not at all._
+
+### **Taurox**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Taurox | 3   | 11 | 10 | 10  | 113 |
+
+**Unit Size:** 1 Taurox 
+
+**Force Org Slot:** Dedicated Transport. Can be used as an alternative choose to a Chimera for any unit that can take a Chimera with the exception of Storm Troopers.
+
+**Wargear:** The Taurox is equipped a Twin-linked Autocannon.
+
+**Options:** A Taurox can purchase vehicle upgrades from the Imperial Guard Armoury. 
+
+**Special Rules**
+
+**Transport:** A Taurox can transport up to 10 models.
+
+_Notes: The Taurox is built using the Vehicle Design Rules._
+
+### **Taurox Prime**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Taurox Prime | 3   | 11 | 10 | 10  | 75 |
+
+**Unit Size:** 1 Taurox Prime 
+
+**Force Org Slot:** Dedicated Transport. Can be used as an alternative choose to a Chimera for Storm Troopers.
+
+**Wargear:** The Taurox is equipped a hull-mounted Twin-linked Autocannon at +38 points or a Twin-linked Hellgun at +5 points. It is also equipped with a turret-mounted Conqueror Cannon at +40 points or a Gatling Cannon at +45 points.
+
+_Gatling Cannon: Range 36", Strength 5, AP 4, Heavy 3D3_
+
+**Options:** A Taurox can purchase vehicle upgrades from the Imperial Guard Armoury. 
+
+**Special Rules**
+
+**Transport:** A Taurox can transport up to 10 models.
+
+_Notes: The Taurox Prime is built using the Vehicle Design Rules._
+
+### **Wyvern**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Wyvern | 3   | 12 | 10 | 10  | 175 |
+
+**Unit Size:** 1 Wyvern 
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Wyvern is equipped a hull-mounted Heavy Bolter. It is also equipped with two Stormshard Mortars.
+
+_Stormshard Mortar: Range G48", Strength 4, AP 6, Heavy 2/Blast_
+
+**Options:** A Wyvern can purchase vehicle upgrades from the Imperial Guard Armoury. 
+
+_Notes: The Wyvern is built using the Vehicle Design Rules._
+
 # Orks
 
 # Tau
