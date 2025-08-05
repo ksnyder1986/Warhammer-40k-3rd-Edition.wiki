@@ -374,7 +374,156 @@ _Notes: The Wyvern is built using the Vehicle Design Rules._
 
 # Orks
 
+### **Attack Fighta**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Attack Fighta | 2 | 10 | 10 | 10  | 115 |
+
+**Unit Size:** 1 Attack Fighta
+
+**Force Org Slot:** Fast Attack
+
+**Wargear:** An Attack Fighta is equipped with two Twin-Linked Big Shootas.
+
+**Options:** The Attack Fighta may be equipped with either two Bombs (+10pts) or two Rokkits (+20pts).
+
+**Special Rules**
+
+**Flyer:** See Imperial Armour book or Vehicle Design Rules.
+
+_Notes: The Attack Fighta is built using the Vehicle Design Rules._
+
+### **Flakk Trukk**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Flakk Trukk | 2 | 10 | 10 | 10  | 80 |
+
+**Unit Size:** 1 Flakk Trukk
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** The Flakk Trukk is equipped with two Flakka-Gunz.
+
+_Flakk-Gunz: Range 48", Strength 7, AP 4, Heavy 2, Anti-Aircraft Mounts_
+
+**Options:** The Flakk Trukk must be equipped with either a Big Shoota (+8pts) or a Rokkit Launcha (+5pts).
+
+The Flakk Trukk may select options from the Ork Vehicle Upgrades as normal.
+
+**Special Rules**
+
+**Anti-Aircraft Mounts:** See Chapter Approved vehicle design rules.
+
+**Fast:** See Main Rulebook.
+
+**Open-Topped**: See Main Rulebook.
+
+_Notes: The Flakk Trukk is built using the Vehicle Design Rules._
+
+### **Gorkanaut**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Structure Points** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Gorkanaut | 4   | 2   | 10   | 13 | 13 | 12| 2   | 2   | 2 | 460 |
+
+**Unit Size:** 1 Gorkanaut
+
+**Force Org Slot:** Super Heavy
+
+**Weapons:** The Gorkanaut is equipped with two Twin-Linked Big Shootas, two Rokkit-Launchas, a Skorcha, a Mega-Shoota and a Klaw of Gork.
+
+_Mega-Shoota: Range 36", Strength 6, AP 4, Heavy 3D3_
+
+_Klaw of Gork: Warmachine Close Combat Weapon. See Vehicle Design Rules._
+
+**Special Rules**
+
+**Super Heavy Tank:** See vehicle design rules for details.
+
+_Notes: Gorkanaut is built using the Vehicle Design Rules. The Klaw of Gork is just a Warmachine Close Combat Weapon and the Mega-Shoota is Gatling Mega-Weapon Big Shoota._
+
+### **Morkanaut**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Structure Points** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Morkanaut | 4   | 2   | 10   | 13 | 13 | 12| 2   | 2   | 2 | 475 |
+
+**Unit Size:** 1 Morkanaut
+
+**Force Org Slot:** Super Heavy
+
+**Weapons:** The Morkanaut is equipped with two Twin-Linked Big Shootas, two Rokkit-Launchas, a Kustom Mega-Blasta, a Kustom Mega-Cannon and a Klaw of Mork.
+
+_Kustom Mega-Cannon: Range 36", Strength 8, AP 2, Heavy1/Blast_
+
+_Klaw of Mork: Warmachine Close Combat Weapon. See Vehicle Design Rules._
+
+**Special Rules**
+
+**Super Heavy Tank:** See vehicle design rules for details.
+
+_Notes: Morkanaut is built using the Vehicle Design Rules. The Klaw of Gork is just a Warmachine Close Combat Weapon and the Kustom Mega-Cannon is a Mega-Weapon Long Barreled Kustom Mega-Blasta._
+
+### **Stompa**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Structure Points** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| Stompa | 4   | 2   | 10   | 13 | 13 | 12| 2   | 2   | 4 | 1015 |
+
+**Unit Size:** 1 Stompa
+
+**Force Org Slot:** Super Heavy
+
+**Weapons:** The Stompa is equipped with three Big-Shootas, one Twin-Linked Big Shoota, three Supa Rokkits, one Deff Kannon, one Skorcha, one Supa-Gatler and a Mega-Choppa.
+
+_Supa Rokkits: Range 24", Strength 9, AP 2, Assault 1_
+
+_Deff Kannon (Frag): Range 36", Strength 6, AP 4, Heavy 1/Ordinance_
+
+_Deff Kannon (Shell): Range 36", Strength 9, AP 2, Heavy 1/Blast. Scatter like Ordnance but uses the small blast marker._
+
+_Supa-Gatler: Range 48", Strength 8, AP, Heavy D3_
+
+_Mega-Choppa: Warmachine Close Combat Weapon. See Vehicle Design Rules._
+
+**Special Rules**
+
+**Transport:** The Stompa can transport a total of 20 Orks.
+
+**Super Heavy Tank:** See vehicle design rules for details.
+
+_Notes: Stompa is built using the Vehicle Design Rules. Supa Rokkits are Mega-Weapon Rokkits (note that they are not one-use in this homebrew). The Deff Kannon is a Mega-Weapon Blast Kannon. The Supa-Gatler is a Gatling Missle-Launcher without the Frag option (so I applied a base cost of 35 instead of 40 points)._
+
 # Tau
+
+### **KV128 Stormsurge**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Structure Points** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| KV128 Stormsurge | 2   | 3   | 5 | 12 | 12 | 12| 3   | 1   | 2 | 440 |
+
+**Unit Size:** 1 KV128 Stormsurge
+
+**Force Org Slot:** Super Heavy
+
+**Weapons:** The Stormsurge is equipped with four Hunter-Killer Missiles, a Cluster Rockets, a Pulse Cannon and a Twin-Linked Smart Missile System. It must also be equipped with one Auxiliary Weapon System of either a Twin-Linked Burst Cannon (8pts) or a Twin-Linked Flamer (15pts).
+
+The Stormsurge can choose from the Tau Vehicle Upgrades any of the following options: Blacksun Filter, Decoy Launchers, Disruption Pod, Flechette Discharger, Multi-Tracker, Pair of Gun Drones, Seeker Missiles, and Target Lock.
+
+_Cluster Rockets: Range 36", Strength 5, AP 5, Heavy 4D3._
+
+_Pulse Cannon: Range 72", Strength 10, AP 1, Heavy 1 Blast._
+
+**Options:** The Stormsurge can choose from the Tau Vehicle Upgrades any of the following options: Blacksun Filter, Decoy Launchers, Disruption Pod, Flechette Discharger, Multi-Tracker, Pair of Gun Drones, Seeker Missiles, and Target Lock.
+
+**Special
+The Stormsurge can choose from the Tau Vehicle Upgrades any of the following options: Blacksun Filter, Decoy Launchers, Disruption Pod, Flechette Discharger, Multi-Tracker, Pair of Gun Drones, Seeker Missiles, and Target Lock. Rules**
+
+**Super Walker:** See vehicle design rules for details.
+
+_Notes: Stormsurge was designed using the VDR as a superheavy walker. The Cluster Rockets are a Gatling Long-Barreled Smart Missile System and the Pulse Cannon is a Blast Railgun._
 
 ### **Piranha**
 
@@ -443,6 +592,54 @@ _Ion Rifle: Range 30", Strength 7, AP 3, Rapid Fire_
 **Flyer:** See Imperial Armour book or Vehicle Design Rules.
 
 _Notes: The Sun Shark Bomber is built using the Vehicle Design Rules._
+
+### **XV95 Ghostkeel Battlesuit**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| XV95 Ghostkeel Battlesuit | 2   | 3   | 5   | 11 | 11 | 10 | 3   | 1   | 65 |
+
+**Unit Size:** 1 XV95 Ghostkeel Battlesuit
+
+**Force Org Slot:** Heavy Support
+
+**Weapons:** XV95 Ghostkeel Battlesuit must choose a Primary Weapon System from Burst Fusion Blaster (+25pts) or a Ion Cannon (+35pts). It must also choose a Shoulder Weapon System from Twin-Linked Burst Cannon (+8pts), Twin-Linked Flamer (+15pts), or Twin-Linked Fusion Blaster (+15pts).
+
+_Burst Fusion Cannon: Range 12", Strength 8, AP 1, Assault 1/Blast/Melta_
+
+**Options:** A XV95 Ghostkeel Battlesuit can purchase from the vehicle upgrades from the Tau Armoury.
+
+**Special Rules**
+
+**Stealthsuit:** Stealthsuits incorporate a holographic disruption field that makes it wearer hard to spot. Enemy models attempting to fire at Stealth armor troops count as if firing at night and must roll to check their spotting distance. 
+
+If the Stealthsuit troopers are not within spotting range the unit misses its chance to fire while searching for a target and so may not choose a different target. 
+
+Stealthsuit troopers count as being in cover if they are assaulted, but not if they charge. If firing at Stealthsuits while the Night Fighting scenario special rules are in effect, the rolled spotting distance is halved.
+
+_Notes: The XV95 Ghostkeel Battlesuit is built using the Vehicle Design Rules. The Burst Fusion Cannon is a Blast Fusion Blaster. The Stealthsuit rule is using the Shroud rule from the Necron rules._
+
+### **XV104 Riptide Battlesuit**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| XV104 Riptide Battlesuit | 2   | 3   | 5   | 12 | 12 | 12 | 3   | 1   | 125 |
+
+**Unit Size:** 1 XV104 Riptide Battlesuit
+
+**Force Org Slot:** Heavy Support
+
+**Weapons:** XV104 Riptide Battlesuit must choose a Primary Weapon System from Heavy Burst Cannon (+35pts) or a Ion Cannon (+35pts). It must also choose a Shoulder Weapon System from Twin-Linked Fusion Blaster (+15pts), Twin-Linked Plasma Rifle (+22pts), or Twin-Linked Smart Missile System (+30pts).
+
+_Heavy Burst Cannon: Range 30", Strength 6, AP 4, Assault 6._
+
+**Options:** A XV104 Riptide Battlesuit can purchase from the vehicle upgrades from the Tau Armoury.
+
+**Special Rules**
+
+**Shield Generator:** Any glancing or penetrating hits against the front or side armour of a Riptide Battlesuit are cancelled on a 4+. After cancelling two hits the shield generate is overwhelmed and shuts down for the remainder of the game.
+
+_Notes: The XV104 Riptide Battlesuit is built using the Vehicle Design Rules. The Heavy Burst Cannon is 2 Mega-Weapon Long-Barreled Burst Cannons (rounded range to 30"). The Shield Generator is granting the vehicle the impact of having two Shield Drones, which is not something a vehicle can normally be equipped with._
 
 # Necron
 
