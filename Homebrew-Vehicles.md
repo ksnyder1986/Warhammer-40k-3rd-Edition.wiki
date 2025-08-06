@@ -555,7 +555,7 @@ _Notes: The Piranha is built using the Vehicle Design Rules._
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
-| Razorshark Strike Fighter | 3 | 11 | 10 | 10  | 94 |
+| Razorshark Strike Fighter | 3 | 10 | 10 | 10  | 110 |
 
 **Unit Size:** 1 Razorshark Strike Fighter
 
@@ -575,7 +575,7 @@ _Notes: The Razorshark Strike Fighter is built using the Vehicle Design Rules._
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
-| Sun Shark Bomber | 3 | 11 | 10 | 10  | 94 |
+| Sun Shark Bomber | 3 | 10 | 10 | 10  | 220 |
 
 **Unit Size:** 1 Sun Shark Bomber
 
