@@ -521,7 +521,7 @@ _Pulse Cannon: Range 72", Strength 10, AP 1, Heavy 1 Blast._
 **Special
 The Stormsurge can choose from the Tau Vehicle Upgrades any of the following options: Blacksun Filter, Decoy Launchers, Disruption Pod, Flechette Discharger, Multi-Tracker, Pair of Gun Drones, Seeker Missiles, and Target Lock. Rules**
 
-**Super Walker:** See vehicle design rules for details.
+**Super-Heavy Walker:** See vehicle design rules for details.
 
 _Notes: Stormsurge was designed using the VDR as a superheavy walker. The Cluster Rockets are a Gatling Long-Barreled Smart Missile System and the Pulse Cannon is a Blast Railgun._
 
