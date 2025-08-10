@@ -727,7 +727,7 @@ _Notes: The Ghost Arc is built using the Vehicle Design Rules._
 
 | **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
 | --- | --- | --- | --- | --- | --- |
-| Night Scythe | 3 | 11 | 11 | 11 | 15 |
+| Night Scythe | 3 | 11 | 11 | 11 | 195 |
 
 **Unit Size:** 1 Night Scythe
 
