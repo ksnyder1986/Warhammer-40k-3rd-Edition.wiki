@@ -289,7 +289,7 @@ _Notes: The Maulerfiend is built using the Vehicle Design Rules._
 
 **Force Org Slot:** Heavy Support
 
-**Wargear:** The Deathstrike Launcher is equipped with a hull mounted Heavy Bolter and a C.
+**Wargear:** The Deathstrike Launcher is equipped with a hull mounted Heavy Bolter and a Deathstrike Missile.
 
 * _Deathstrike Launcher: Range G24"-960", Strength 10, Armour Piercing 1, Heavy 1/Ordnance. One Shot Only._
 
@@ -311,6 +311,34 @@ On a roll of 6 or more, the Deathstrike Missile can be fired. A natural roll of 
 **Ignore Cover:** Cover saves may not be taken against hits caused by a Deathstrike missile.
 
 _Notes: The Hunter is built using the Vehicle Design Rules. Pricing the cost of the missile is a fools errand, so making it 35pts more expensive than a Basilisk with the knowledge it can only fire once and possibly not at all._
+
+### **Rogal Dorn Battle Tank**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Taurox | 3   | 14 | 14 | 13 | 275 |
+
+**Unit Size:** 1 Rogal Dorn Battle Tank
+
+**Force Org Slot:** Heavy Support
+
+**Wargear:** A Rogal Dorn Battle Tank is equipped with a hull mounted Gatling Heavy Bolter and a Turret mounted Twin-Linked Battle Cannon.
+
+**Options:** The Gatling Heavy Bolter may be replaced with a Conqueror Cannon at no cost. The Twin-Linked Battle Cannon may be replaced with a Vanquisher Cannon with coaxial Autocannon for no cost.
+
+* _Gatling Heavy Bolter: Range 36", Strength 5, Armour Piercing 4, Heavy 3D3_
+
+The Rogal Dorn may equip sponson weapons choosing between two Heavy Bolters at +30pts or two Multi-meltas at +60pts.
+
+The Rogal Dorn may choose to have glacius weapons. It chooses between two Heavy Stubbers at +20pts or two Meltaguns at +20pts.
+
+A Rogal Dorn can purchase vehicle upgrades from the Imperial Guard Armoury. 
+
+**Special Rules**
+
+**Lumbering:** The Rogal Dorn can move up to 6" a turn. It must always move straight ahead, but can pivot by up to 90 degrees at the end of the move.
+
+_Notes: The Taurox is built using the Vehicle Design Rules._
 
 ### **Taurox**
 
