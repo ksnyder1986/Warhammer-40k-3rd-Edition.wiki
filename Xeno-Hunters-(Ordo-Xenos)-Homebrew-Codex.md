@@ -71,6 +71,12 @@ A maximum of one Xeno Mercenary Leader may be chosen from the below list of HQ c
 >
 > **Heavy Support:** 0-1 XV88 Broadside Battle Suit Team
 
+## **Deathwatch Space Marine Special Rules**
+
+**True Grit:** The model may count their bolter as a bolt pistol in close combat and will therefore be allowed to roll an extra Attack dice if they have been equipped with a second pistol or close combat weapon. However, a model using their bolter in this manner cannot receive the attack bonus for charging.
+
+**And They Shall Know No Fear:** Automatically regroup when falling back even when at less than 50%. Enemy advances are treated as a new Assault (enemy striking +1A the following turn). If the enemy does not advance, the Space Marines can move, shoot, and assault as normal in their following turn.
+
 ## **HQ**
 
 ### **0 - 1 Ordo Xenos Inquisitor Lord**
@@ -139,15 +145,99 @@ _Notes: The retinue is mostly identical to the retinue from the other two Inquis
 
 ### **0-1 Deathwatch Space Marine Master**
 
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine Master | 5   | 5   | 4  | 4   | 3   | 5   | 3   | 10  | 3+  | 60 |
+
+**Unit Size:** 1 Deathwatch Space Marine Master
+
+**Options:** An Deathwatch Space Marine Master may be given any equipment allowed from the Deathwatch Space Marine Armoury.
+
+**Special Rules**
+
+**Independent Character:** The Deathwatch Space Marine Master is an independent character and follows all the rules for characters in the Warhammer 40,000 rulebook.
+
+_Notes: The Deathwatch Master has the same stats as a Force Commander._
+
 ### **0-1 Deathwatch Space Marine Captain**
+
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine Captain | 5   | 5   | 4  | 4   | 2   | 5   | 3   | 9 | 3+  | 45 |
+
+**Unit Size:** 1 Deathwatch Space Marine Captain
+
+**Options:** An Deathwatch Space Marine Captain may be given any equipment allowed from the Deathwatch Space Marine Armoury.
+
+**Special Rules**
+
+**Independent Character:** The Deathwatch Space Marine Captain is an independent character and follows all the rules for characters in the Warhammer 40,000 rulebook.
+
+_Notes: The Deathwatch Captain has the same stats as a Commander._
 
 ### **0-1 Deathwatch Space Marine Chaplain**
 
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine Chaplain | 5   | 5   | 4  | 4   | 2   | 5   | 3   | 9 | 3+  | 70 |
+
+**Unit Size:** 1 Deathwatch Space Marine Chaplain
+
+**Options:** An Deathwatch Space Marine Chaplain may be given any equipment allowed from the Deathwatch Space Marine Armoury.
+
+**Special Rules**
+
+**Independent Character:** The Deathwatch Space Marine Chaplain is an independent character and follows all the rules for characters in the Warhammer 40,000 rulebook.
+
+**Rosarius:** The Deathwatch Chaplain has a 4+ Invulnerable Save.
+
+_Notes: The Deathwatch Chaplain has the same stats as a Chaplain._
+
 ### **0-1 Deathwatch Space Marine Librarian**
+
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine Librarian | 5   | 5   | 4  | 4   | 2   | 5   | 3   | 9 | 3+  | 60 |
+
+**Unit Size:** 1 Deathwatch Space Marine Librarian
+
+**Options:** An Deathwatch Space Marine Librarian may be given any equipment allowed from the Deathwatch Space Marine Armoury.
+
+The Librarian may also choose one Psychic Power from the Ordo Xenos Psychic Power List.
+
+**Special Rules**
+
+**Independent Character:** The Deathwatch Space Marine Librarian is an independent character and follows all the rules for characters in the Warhammer 40,000 rulebook.
+
+**Smite:** The Deathwatch Space Marine Librarian knows the Smite Psychic power.
+
+_Notes: The Deathwatch Librarian has the same stats as a Librarian._
 
 ## **TROOPS**
 
 ### **Deathwatch Space Marine Squad**
+
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine | 4   | 4   | 4  | 4   | 1   | 4   | 1   | 9 | 3+  | 20 |
+| Deathwatch Space Marine Veteran Sergeant | 4   | 4   | 4  | 4   | 1   | 4   | 1   | 9 | 3+  | 30 |
+| Deathwatch Space Marine Veteran | 4   | 4   | 4  | 4   | 1   | 4   | 2   | 9 | 3+  | +10 |
+
+**Unit Size:** 4-9 Deathwatch Space Marines and 1 Deathwatch Space Marine Veteran Sergeant.
+
+**Weapons:** Boltgun, Close Combat Weapon, Frag Grenades, Krak Grenades and Melta Bombs.
+
+**Options:** Up to two Deathwatch Space Marines may choose to replace their Bolters with the following weapons: Bolter w/ M.40 Targeter at +10 points; Flamer at +3 points; Heavy Bolter w/ Hellfire Ammo and Suspensors at +15 points; Meltagun at +10 points; or Plasma Gun at +6 points.
+
+Any number of Deathwatch Space Marines may choose to update to Veterans for +10 points. Each Veteran may choose to replace their Close Combat Weapon with a Lighting Claw for +25 points, Power Fist for +25 points, or a Power Weapon for +15 points. They may alternatively choose to replace both their Boltgun and Close Combat Weapon with a pair of Lightning Claws for +30 points. A Veteran may not choose these weapon options if they replaced their Bolter with a special ranged weapon. 
+
+**Deathwatch Special Ammo:** The Deathwatch Space Marine Squad may purchase special ammo to enhance their bolt weapons. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model.
+
+**Characters:** The Deathwatch Space Marine Veteran Sergeant may purchase weapons and wargear from the Deathwatch Armoury.
+
+**Transport:** The Deathwatch Space Marine Squad may purchase a Razorback +70 points if the unit contains 6 or fewer models. They may instead purchase a Rhino for +50 points.
+
+_Notes: The Deathwatch Space Marine Squad is largely identical to the Deathwatch Kill Team found in Chapter Approved. The most significant change is to replace the Captain with a Veteran Sergeant and that they lose the free Deep Strike rule._
 
 ### **Inquisitorial Storm Trooper Squad**
 
@@ -194,9 +284,25 @@ _Notes: Identical to the Death-Cult Assassins unit from Codex Daemon Hunters._
 
 ### **Deathwatch Dreadnought**
 
-### **Deathwatch Dreadnought**
-
 ### **Deathwatch Terminators**
+
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Terminator | 4   | 4   | 4  | 4   | 1   | 4   | 2   | 9 | 2+  | 42 |
+
+**Unit Size:** 3-5 Deathwatch Terminators.
+
+**Weapons:** Storm Bolter and Power Fist.
+
+**Options:** Any Deathwatch Terminator may replace their Storm Bolter and Power Fist with the following options: Storm Bolter and Power Weapon at no cost; Pair of Lightning Claws at no cost; Storm Shield and Thunder Hammer at no cost; Storm Bolter and Chainfist at +5 points; Assault Cannon and Powerfist at +20 points; Assault Cannon and Chainfist at +5 points; Heavy Flamer and Power Fist at +10 points; Heavy Flamer and Chainfist at +15 points; or a Cyclone Missile Launcher for +20 points.
+
+**Deathwatch Special Ammo:** The Deathwatch Terminators may purchase special ammo to enhance their bolt weapons. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model.
+
+**Special Rules**
+
+**Deep Strike:** The Deathwatch Terminators may use the Deep Strike rules if the scenario permits.
+
+_Notes: The Deathwatch Terminators are normal Space Marine Terminators, with the major exception that they may choose from a multitude of weapons to make squads of various layouts._
 
 ### **Deathwatch Vanguard Veterans**
 
