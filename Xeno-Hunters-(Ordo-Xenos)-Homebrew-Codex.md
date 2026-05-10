@@ -77,6 +77,18 @@ A maximum of one Xeno Mercenary Leader may be chosen from the below list of HQ c
 
 **And They Shall Know No Fear:** Automatically regroup when falling back even when at less than 50%. Enemy advances are treated as a new Assault (enemy striking +1A the following turn). If the enemy does not advance, the Space Marines can move, shoot, and assault as normal in their following turn.
 
+**Deathwatch Special Ammo:** The Deathwatch issue enhanced bolter ammunition to its chapter members that increase their utility in specialized situations. Inferno bolts are filled with a oxy-phosphor gel that causes horrific burning wounds that increase the amount of damage they cause to exposed flesh. Kraken bolts have an adamantine core and improved bolt propellant for increased range and penetrating power. Metal Storm bolts are designed to explode into fragments when in close proximity to the enemy allowing the wielder to fire from the hip, increasing the volume of fire at the expense of range and penetrating power.
+
+When equipped with a Bolter the special ammunition rounds change the bolter profiles to the following:
+* _**Metal Storm** - Range: 18" Strength: 3 AP: - Type: Assault 2_
+* _**Inferno Bolts** - Range: 24" Strength: 4 AP: 5 Type: Rapid Fire Special: Re-roll failed wound rolls_
+* _**Kraken Bolts** - Range: 30" Strength: 4 AP: 4 Type: Rapid Fire_
+
+When equipped with a Storm Bolter the special ammunition rounds change the Storm Bolter profiles to the following:
+* _**Metal Storm** - Range: 18" Strength: 3 AP: - Type: Assault 3_
+* _**Inferno Bolts** - Range: 24" Strength: 4 AP: 5 Type: Assault 2 Special: Re-roll failed wound rolls_
+* _**Kraken Bolts** - Range: 30" Strength: 4 AP: 4 Type: Assault 2_
+
 ## **HQ**
 
 ### **0 - 1 Ordo Xenos Inquisitor Lord**
@@ -225,13 +237,13 @@ _Notes: The Deathwatch Librarian has the same stats as a Librarian._
 
 **Unit Size:** 4-9 Deathwatch Space Marines and 1 Deathwatch Space Marine Veteran Sergeant.
 
-**Weapons:** Boltgun, Close Combat Weapon, Frag Grenades, Krak Grenades and Melta Bombs.
+**Weapons:** Boltgun, Close Combat Weapon, Frag Grenades, Krak Grenades and Melta Bombs. The Veteran Sergeant may replace his Boltgun with a Bolt Pistol at no cost.
 
 **Options:** Up to two Deathwatch Space Marines may choose to replace their Bolters with the following weapons: Bolter w/ M.40 Targeter at +10 points; Flamer at +3 points; Heavy Bolter w/ Hellfire Ammo and Suspensors at +15 points; Meltagun at +10 points; or Plasma Gun at +6 points.
 
 Any number of Deathwatch Space Marines may choose to update to Veterans for +10 points. Each Veteran may choose to replace their Close Combat Weapon with a Lighting Claw for +25 points, Power Fist for +25 points, or a Power Weapon for +15 points. They may alternatively choose to replace both their Boltgun and Close Combat Weapon with a pair of Lightning Claws for +30 points. A Veteran may not choose these weapon options if they replaced their Bolter with a special ranged weapon. 
 
-**Deathwatch Special Ammo:** The Deathwatch Space Marine Squad may purchase special ammo to enhance their bolt weapons. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model.
+**Deathwatch Special Ammo:** The Deathwatch Space Marine Squad may purchase special ammo to enhance their bolt weapons. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model for the entire squad.
 
 **Characters:** The Deathwatch Space Marine Veteran Sergeant may purchase weapons and wargear from the Deathwatch Armoury.
 
@@ -284,6 +296,24 @@ _Notes: Identical to the Death-Cult Assassins unit from Codex Daemon Hunters._
 
 ### **Deathwatch Dreadnought**
 
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Dreadnought | 4   | 4   | 6(10) | 12 | 12 | 10  | 4   | 2   | 75 |
+
+**Unit Size:** 1 Deathwatch Dreadnought
+
+**Weapons:** The Deathwatch Dreadnought is equipped with a Dreadnought Close Combat Weapon with integrated Storm Bolter. The Storm Bolter can be replaced with a Heavy Flamer for +10 points. Both the Dreadnought Close Combat Weapon and Storm Bolter can be replaced with a Missile Launcher for +10 points, but in this case the Strength of the Dreadnought is changed to 6.
+
+Additionally, the Dreadnought must be equipped with one ranged weapon chosen from an Assault Cannon for +30 points, Multi-melta for +40 points, Plasma Cannon for +40 points, Twin-linked Autocannon for +35 points, Twin-linked Heavy Bolter for +30 points, or a Twin-linked Lascannon for +50 points.
+
+**Options:** The Dreadnought can choose to purchase vehicle upgrades from the Deathwatch Vehicle Upgrade options limited to Extra Armour, Searchlight and Smoke Launchers.
+
+**Special Rules**
+
+**Walker:** See Vehicle chapter in the Main Rule Book for details.
+
+_Notes: The Deathwatch Dreadnought it identical to the Space Marine Dreadnought from Codex Space Marines._
+
 ### **Deathwatch Terminators**
 
 | **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
@@ -296,17 +326,53 @@ _Notes: Identical to the Death-Cult Assassins unit from Codex Daemon Hunters._
 
 **Options:** Any Deathwatch Terminator may replace their Storm Bolter and Power Fist with the following options: Storm Bolter and Power Weapon at no cost; Pair of Lightning Claws at no cost; Storm Shield and Thunder Hammer at no cost; Storm Bolter and Chainfist at +5 points; Assault Cannon and Powerfist at +20 points; Assault Cannon and Chainfist at +5 points; Heavy Flamer and Power Fist at +10 points; Heavy Flamer and Chainfist at +15 points; or a Cyclone Missile Launcher for +20 points.
 
-**Deathwatch Special Ammo:** The Deathwatch Terminators may purchase special ammo to enhance their bolt weapons. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model.
+**Deathwatch Special Ammo:** The Deathwatch Terminators may purchase special ammo to enhance their bolt weapons. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model for the entire squad.
 
 **Special Rules**
 
 **Deep Strike:** The Deathwatch Terminators may use the Deep Strike rules if the scenario permits.
 
-_Notes: The Deathwatch Terminators are normal Space Marine Terminators, with the major exception that they may choose from a multitude of weapons to make squads of various layouts._
+_Notes: The Deathwatch Terminators are normal Space Marine Terminators, with the major exception that they may choose from a multitude of weapons to make squads of various layouts and can have special ammo._
 
 ### **Deathwatch Vanguard Veterans**
 
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Vanguard Veteran | 4   | 4   | 4  | 4   | 1   | 4   | 2   | 9 | 3+  | 30 |
+
+**Unit Size:** 1-3 Deathwatch Vanguard Veteran may be chosen as a single Elites choice. They are deployed as a single choice, but do not need to be placed together and operate independently during the game.
+
+**Options:** An Deathwatch Vanguard Veteran may be given any equipment allowed from the Deathwatch Space Marine Armoury.
+
+**Special Rules**
+
+**Independent Character:** The Deathwatch Space Marine Vanguard is an independent character and follows all the rules for characters in the Warhammer 40,000 rulebook.
+
+_Notes: Vanguard Veterans are the same as a Space Marine Leader. They are intended to provide additional characters that can be equipped with Armoury items and join units as leaders._
+
 ### **0-1 Deathwatch Venerable Dreadnought**
+
+| **Model** | **WS** | **BS** | **S** | **Front** | **Side** | **Rear** | **I** | **A** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Venerable Dreadnought | 5   | 5   | 6(10) | 12 | 12 | 10  | 4   | 3   | 125 |
+
+**Unit Size:** 1 Deathwatch Venerable Dreadnought
+
+**Restriction:** A Deathwatch Venerable Dreadnought can only be purchased if the list includes a Deathwatch Space Marine Master or Deathwatch Space Marine Captain.
+
+**Weapons:** The Dreadnought is equipped with a Dreadnought Close Combat Weapon with integrated Storm Bolter. The Storm Bolter can be replaced with a Heavy Flamer for +10 points. Both the Dreadnought Close Combat Weapon and Storm Bolter can be replaced with a Missile Launcher for +10 points, but in this case the Strength of the Dreadnought is changed to 6.
+
+Additionally, the Dreadnought must be equipped with one ranged weapon chosen from an Assault Cannon for +30 points, Multi-melta for +40 points, Plasma Cannon for +40 points, Twin-linked Autocannon for +35 points, Twin-linked Heavy Bolter for +30 points, or a Twin-linked Lascannon for +50 points.
+
+**Options:** The Dreadnought can choose to purchase vehicle upgrades from the Deathwatch Vehicle Upgrade options limited to Extra Armour, Searchlight and Smoke Launchers.
+
+**Special Rules**
+
+**Hard to Kill:** Venerable Dreadnoughts are extraordinarily tenacious. When taking a glancing or penetrating hit, you may force your opponent to re-roll the resulting damage.
+
+**Walker:** See Vehicle chapter in the Main Rule Book for details.
+
+_Notes: The Deathwatch Dreadnought it identical to the Venerable Dreadnought from Imperial Armour._
 
 ### **Ordo Xenos Inquisitor
 
@@ -332,20 +398,235 @@ _Notes: Identical to the Ordo Malleus or Ordo Hereticus Inquisitor unit from Cod
 
 ### **Deathwatch Space Marines Assault Squad**
 
-### **Deathwatch Bikers**
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine | 4   | 4   | 4  | 4   | 1   | 4   | 1   | 9 | 3+  | 30 |
+| Deathwatch Space Marine Veteran Sergeant | 4   | 4   | 4  | 4   | 1   | 4   | 1   | 9 | 3+  | 40 |
+| Deathwatch Space Marine Veteran | 4   | 4   | 4  | 4   | 1   | 4   | 2   | 9 | 3+  | +10 |
+
+**Unit Size:** 4-9 Deathwatch Space Marines and 1 Deathwatch Space Marine Veteran Sergeant.
+
+**Weapons:** Bolt Pistol, Close Combat Weapon, Frag Grenades, Krak Grenades, Melta Bombs.
+
+**Equipment:** Jump Packs
+
+**Options:** Up to two Deathwatch Space Marines may choose to replace their Bolt Pistols with Plasma Pistols for +5 points.
+
+Any number of Deathwatch Space Marines may choose to update to Veterans for +10 points. Each Veteran may choose to replace their Close Combat Weapon with a Lighting Claw for +25 points, Power Fist for +25 points, or a Power Weapon for +15 points. They may alternatively choose to replace both their Bolt Pistol and Close Combat Weapon with a pair of Lightning Claws for +30 points. A Veteran may not choose these weapon options if they replaced their Bolt Pistol with a special ranged weapon. 
+
+**Deathwatch Special Ammo:** The Deathwatch Bikers may purchase special ammo to enhance their twin-linked bolters. They may purchase either Inferno Bolts, Kraken Bolts or Metal Storm Ammunition for +5 points per model for the entire squad. The twin-linked bolters retain the twin-linked rule regardless of what ammo type was chosen.
+
+**Characters:** The Deathwatch Space Marine Veteran Sergeant may purchase weapons and wargear from the Deathwatch Armoury.
+
+**Special Rules**
+
+**Jump Infantry:** Follows the normal rules for Jump Infantry in the Warhammer 40,000 rulebook.
+
+_Notes: The Deathwatch Space Marine Squad is largely identical to the Deathwatch Kill Team found in Chapter Approved, but gains Jump Packs for +10 points._
+
+### **Deathwatch Space Marine Bikers**
+
+| **Model** | **WS** | **BS** | **S** | **T** | **W** | **I** | **A** | **Ld** | **Sv** | **Pts** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Deathwatch Space Marine Biker | 4   | 4   | 4  | 4(5)   | 1   | 4   | 1   | 9 | 3+  | 35 |
+| Deathwatch Space Marine Veteran Sergeant | 4   | 4(5)   | 4  | 4   | 1   | 4   | 1   | 9 | 3+  | 50 |
+| Deathwatch Space Marine Veteran | 4   | 4   | 4  | 4(5)  | 1   | 4   | 2   | 9 | 3+  | +10 |
+
+**Unit Size:** 2-4 Deathwatch Space Marines and 1 Deathwatch Space Marine Veteran Sergeant.
+
+**Weapons:** Space Marine Bikes are fitted with Twin-Linked Bolters. Each Space Marine Biker is equipped with a Bolt Pistol.
+
+**Equipment:** Space Marine Bike.
+
+**Options:** Up to two Deathwatch Space Marines may choose to replace their Bolt Pistols with either a Flamer for +3 points, a Meltagun for +10 points or a Plasma Gun for +6 points.
+
+Any number of Deathwatch Space Marines may choose to update to Veterans for +10 points. Each Veteran may choose to replace their Bolt Pistol with a Power Fist for +25 points, or a Power Weapon for +15 points. A Veteran may not choose these weapon options if they replaced their Bolt Pistol with a special ranged weapon. 
+
+**Characters:** The Deathwatch Space Marine Veteran Sergeant may purchase weapons and wargear from the Deathwatch Armoury.
+
+**Special Rules**
+
+**Bikes:** Follows the normal rules for Bikes in the Warhammer 40,000 rulebook.
+
+_Notes: The Deathwatch Space Marine Squad is largely identical to the Deathwatch Kill Team found in Chapter Approved, but gains Jump Packs for +10 points._
 
 ## **HEAVY SUPPORT**
 
 ### **Deathwatch Corvus Blackstar**
 
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Corvus Blackstar | 4   | 12 | 12 | 10 | 235 |
+
+**Unit Size:** 1 Corvus Blackstar 
+
+**Weapons:** The Corvus Blackstar is equipped with either a Twin-linked Assault Cannon or a Twin-linked Lascannon. It is also equipped with 4 Hellstrike Missiles.
+
+_**Hellstrike Missiles:** Range: Unlimited Strenth: 8 Armour Piercing: 3 Type: Heavy 1 Abilities: One Shot_
+
+**Options:** The Corvus Blackstar may be equipped with the following Navy Vehicle Upgrades (see Imperial Armour for details), Armoured Cockpit for +20 points, Ejector Seats for +10 points, Flare/Chaff Launcher for +5 points, Illum Flare for +3 points, Infrared Targeting for +10 points, and Nose Part for +10 points.
+
+**Transport:** The Corvus Blackstar can carry up to 12 models. A model in Terminator Armour counts as two passengers. It may carry Bikes, which count as three passengers each.
+
+**Special Rules**
+
+**Ceramite Shielding:** The Blackstar's reentry shielding makes it resistant to melta weapons. Melta weapons, including melta bombs, never roll a extra dice for armour penetration due to being at half range against a Blackstar.
+
+**Flyer:** See rules regarding flyers in Vehicle Design Rules or Imperial Armour.
+
+**VTOL Hover Mode:** See rules for VTOL Hover Mode in Imperial Armour for Valkryies and Vultures.
+
+_Notes: The Corvus Blackstar was designed using the vehicle design rules based on the 7th Edition rules._
+
 ### **Deathwatch Land Raider**
+
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Land Raider | 4   | 14  | 14  | 14  | 250 |
+
+**Unit Size:** 1 Land Raider
+
+**Weapons:** The Land Raider is equipped with a hull mounted Twin-Linked Heavy Bolter and two sponson mounted Twin-Linked Lascannons.
+
+**Options:** The Land Raider may be equipped with Xenohunters vehicle upgrades.
+
+**Transport:** The Land Raider can carry up to ten models. A model in Terminator Armour counts as two passengers.
+
+**Special Rules**
+
+**Deus Ex Machina:** If the crew are stunned then the Machine Spirit will take over temporarily. The Land Raider may be moved directly forward up to its maximum move.
+
+**Fire Control:** The Land Raider may always fire one additional weapon system to those it would normally be able to fire. This shot may be against a different target to that engaged by the crew. Automatic targeting is less accurate and therefore conducted with BS2. If the crew are stunned or shaken, the Machine Spirit may still fire a weapon using this rule.
 
 ### **0-1 Deathwatch Land Raider Crusader**
 
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Land Raider Crusader | 4   | 14  | 14  | 14  | 255 |
+
+**Unit Size:** 1 Land Raider Crusader
+
+**Weapons:** The Land Raider Crusader is equipped with two Hurricane Pattern Bolters, two Twin-linked Assault Cannons and a Multi-Melta. It is also equipped with Frag Assault Launchers.
+
+**Options:** The Land Raider Crusader may be equipped with Xenohunters vehicle upgrades.
+
+**Transport:** The Land Raider can carry up to 15 models. A model in Terminator Armour counts as two passengers.
+
+**Special Rules**
+
+**Deus Ex Machina:** If the crew are stunned then the Machine Spirit will take over temporarily. The Land Raider may be moved directly forward up to its maximum move.
+
+**Extra Armour:** Count the 'Crew Stunned' result as 'Crew Shaken' instead.
+
+**Fire Control:** The Land Raider may always fire one additional weapon system to those it would normally be able to fire. This shot may be against a different target to that engaged by the crew. Automatic targeting is less accurate and therefore conducted with BS2. If the crew are stunned or shaken, the Machine Spirit may still fire a weapon using this rule.
+
+**Frag Assault Launchers:** Any unit that assaults on the same turn it disembarks from the Crusader counts as having frag grenades.
+
 ### **0-1 Deathwatch Land Raider Redeemer**
 
-### **Orbital Strike**
+| **Model** | **BS** | **Front** | **Side** | **Rear** | **Pts** |
+| --- | --- | --- | --- | --- | --- |
+| Land Raider Redeemer | 4   | 14  | 14  | 14  | 255 |
 
-## **SUPER-HEAVY**
+**Unit Size:** 1 Land Raider Redeemer 
 
-### **Deathwatch Thunderhawk**
+**Weapons:** The Land Raider Redeemer is equipped with two Heavy Flamers, two Twin-linked Assault Cannons and a Multi-Melta. It is also equipped with Frag Assault Launchers.
+
+**Options:** The Land Raider Redeemer may be equipped with Xenohunters vehicle upgrades.
+
+**Transport:** The Land Raider can carry up to 15 models. A model in Terminator Armour counts as two passengers.
+
+**Special Rules**
+
+**Deus Ex Machina:** If the crew are stunned then the Machine Spirit will take over temporarily. The Land Raider may be moved directly forward up to its maximum move.
+
+**Extra Armour:** Count the 'Crew Stunned' result as 'Crew Shaken' instead.
+
+**Fire Control:** The Land Raider may always fire one additional weapon system to those it would normally be able to fire. This shot may be against a different target to that engaged by the crew. Automatic targeting is less accurate and therefore conducted with BS2. If the crew are stunned or shaken, the Machine Spirit may still fire a weapon using this rule.
+
+**Frag Assault Launchers:** Any unit that assaults on the same turn it disembarks from the Crusader counts as having frag grenades.
+
+### **0-1 Orbital Strike**
+
+| **Strike Type** | **Pts** | **Strength** | **AP** | **Notes** |
+| --- | --- | --- | --- | --- |
+| Lance Strike | 70   | 10 | 1  | Ordnance Blast  |
+| Melta Torpedo | 80   | 8  | 3  | Ordnance Blast; 2D6 Armour Penetration  |
+| Barrage Bomb | 60   | 6  | 4  | Ordnance Blast  |
+
+**Options:** Select the strike from one of the types available above.
+
+**Special Rules**
+
+**Orbital Strike:** See rules for Orbital Strikes in Codex Deamonhunters or Codex Witch Hunters.
+
+## **Xenohunters Armoury**
+
+| **Wargear** | **Pts** |
+| --- | --- |
+| Artificer Armour | 20  |
+| Auspex | 2   |
+| Banebolts of Eryxia<sup>B</sup> | ?? | 
+| Bionics | 10  |
+| Digital Weapons<sup>I</sup> | 10  |
+| EMP Grenades<sup>3</sup> | 3  |
+| Dominus Aegis<sup>B</sup> | 10  |
+| Frag Grenades<sup>2</sup> | 1   |
+| Gun Drone<sup>I</sup> | 10  |
+| Haywire Grenades<sup>3</sup> | 3  |
+| Holy Relic<sup>1</sup> | 30  |
+| Inferno Bolts<sup>B</sup> | 5 |
+| Inquisitorial Mandate<sup>I</sup> | 40  |
+| Jump Pack<sup>1</sup><sup>B</sup> | 20 |
+| Krak Grenades<sup>2</sup> | 2   |
+| Kraken Bolts<sup>B</sup> | 5 |
+| Liber Xenologis<sup>I</sup> | 25  |
+| Master-crafted Weapon | 15  |
+| Melta Bombs<sup>2</sup> | 5   |
+| Metal Storm Ammunition<sup>B</sup> | 5  |
+| Nathecium<sup>B</sup> | 25 |
+| Photon Grenades<sup>3</sup> | 1  |
+| Power Armour | 10  |
+| Psycannon Bolts<sup>I</sup> | 10  |
+| Psychic Hood<sup>I</sup> | 10  |
+| Purity Seals | 5   |
+| Refractor Field<sup>3</sup> | 15  |
+| Shield Drone<sup>I</sup> | 15|
+| Space Marine Bike<sup>1</sup><sup>B</sup> | 35 |
+| Targeter<sup>3</sup> | 1  |
+| Teleport Homer<sup>B</sup> | 5 |
+| Terminator Armour<sup>1</sup><sup>B</sup> | 25 |
+| Universal Anathema<sup>I</sup> | 20 |
+
+| **One-Handed Weapons** | **Pts** |
+| --- | --- |
+| Close Combat Weapon | 1   |
+| Inferno Pistol<sup>S</sup> | 15  |
+| Lightning Claw<sup>A</sup> | 25  |
+| Plasma Pistol<sup>S</sup> | 15  |
+| Power Lance<sup>3</sup> | 15  |
+| Power Weapon | 15  |
+| Storm Shield<sup>A</sup> | 10  |
+| Thunder Hammer<sup>A</sup> | 30  |
+
+| **Two-Handed Weapons** | **Pts** |
+| --- | --- |
+| Bolter<sup>S</sup> | 2   |
+| Castellan Axe<sup>A</sup> | 30  |
+| Combi-Flamer<sup>S</sup> | 10  |
+| Combi-Melta<sup>S</sup> | 15  |
+| Combi-Plasma Gun<sup>S</sup> | 15  |
+| Eviscerator<sup>S</sup> | 25  |
+| Guardian Spear<sup>A</sup> | 30  |
+| Pair of Lightning Claws<sup>A</sup> | 30  |
+| Storm Bolter<sup>S</sup> | 10  |
+
+<sup>1 Independent Characters Only</sup>
+
+<sup>2 Models in Terminator may not purchase</sup>
+
+<sup>3 Deathwatch models may not purchase</sup>
+
+<sup>B Only Deathwatch characters may purchase</sup>
+
+<sup>I Only Inquisitors may purchase</sup>
