@@ -560,6 +560,28 @@ _Notes: The Corvus Blackstar was designed using the vehicle design rules based o
 
 **Orbital Strike:** See rules for Orbital Strikes in Codex Deamonhunters or Codex Witch Hunters.
 
+## **Xenohunters Psychic Powers**
+
+| **Power** | **Pts** |
+| --- | --- |
+| Conceal | 20   |
+| Fortune | 20  |
+| Hammerhand | 10 |
+| His Sight is Boundless | 20  |
+| Scourging | 15  |
+| Word of the Emperor | 10 |
+
+## **Xenohunters Vehicle Upgrades**
+
+| **Vehicle Upgrade** | **Pts** |
+| --- | --- |
+| Dozer Blade | 5   |
+| Extra Armour | 5  |
+| Hunter-killer Missile | 15 |
+| Pintle-mounted Storm Bolter | 10  |
+| Searchlight | 1  |
+| Smoke Launchers | 3 |
+
 ## **Xenohunters Armoury**
 
 | **Wargear** | **Pts** |
@@ -600,26 +622,37 @@ _Notes: The Corvus Blackstar was designed using the vehicle design rules based o
 
 | **One-Handed Weapons** | **Pts** |
 | --- | --- |
+| Baster<sup>R</sup> | 6 |
+| Bolt Pistol | 1 |
+| Chainfist<sup>T</sup> | 30 |
 | Close Combat Weapon | 1   |
-| Inferno Pistol<sup>S</sup> | 15  |
-| Lightning Claw<sup>A</sup> | 25  |
-| Plasma Pistol<sup>S</sup> | 15  |
-| Power Lance<sup>3</sup> | 15  |
+| Crozius Arcanum<sup>B</sup> | 30 |
+| Force Weapon<sup>BI</sup>
+| Hell Pistol<sup>3</sup> | 15  |
+| Lightning Claw | 25  |
+| Needle Pistol<sup>R</sup>| 5 |
+| Plasma Pistol | 15  |
+| Power Fist | 25 |
 | Power Weapon | 15  |
-| Storm Shield<sup>A</sup> | 10  |
-| Thunder Hammer<sup>A</sup> | 30  |
+| Shuriken Pistol<sup>R</sup> | 1 | 
+| Storm Shield<sup>B</sup> | 10  |
+| Thunder Hammer<sup>B</sup> | 30  |
 
 | **Two-Handed Weapons** | **Pts** |
 | --- | --- |
-| Bolter<sup>S</sup> | 2   |
-| Castellan Axe<sup>A</sup> | 30  |
-| Combi-Flamer<sup>S</sup> | 10  |
-| Combi-Melta<sup>S</sup> | 15  |
-| Combi-Plasma Gun<sup>S</sup> | 15  |
-| Eviscerator<sup>S</sup> | 25  |
-| Guardian Spear<sup>A</sup> | 30  |
-| Pair of Lightning Claws<sup>A</sup> | 30  |
-| Storm Bolter<sup>S</sup> | 10  |
+| Bolter | 2   |
+| Combi-Flamer | 10  |
+| Combi-Grenade Launcher | 10 |
+| Combi-Melta | 15  |
+| Combi-Plasma Gun | 15  |
+| Executioner<sup>R</sup> | 20|
+| Gauss Flayer<sup>R</sup> | 5 |
+| Pulse Carbine<sup>R</sup> | 2 |
+| Pulse Rifle<sup>R</sup> | 2 |
+| Punisher<sup>R</sup> | 20 |
+| Shotgun<sup>3</sup> | 1 |
+| Pair of Lightning Claws<sup>B</sup> | 30  |
+| Storm Bolter | 10  |
 
 <sup>1 Independent Characters Only</sup>
 
@@ -630,3 +663,7 @@ _Notes: The Corvus Blackstar was designed using the vehicle design rules based o
 <sup>B Only Deathwatch characters may purchase</sup>
 
 <sup>I Only Inquisitors may purchase</sup>
+
+<sup>R Only Rogue Traders and Inquisitors may purchase</sup>
+
+<sup>T Terminators Only</sup>
